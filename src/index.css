@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&family=Space+Grotesk:wght@600;700;800&display=swap');
+
+:root {
+  --paper-white: #FAFBFC;
+  --grid-blue: #C9E2F5;
+  --ink-navy: #1B3A5C;
+  --notebook-red: #E63946;
+  --sticky-yellow: #FFD93D;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--paper-white);
+  color: var(--ink-navy);
+}
+
+body {
+  background-color: var(--paper-white);
+  color: var(--ink-navy);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Notebook paper checked/graph-paper background */
+.notebook-bg {
+  background-color: var(--paper-white);
+  background-image: 
+    linear-gradient(to right, rgba(201, 226, 245, 0.4) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(201, 226, 245, 0.4) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.font-marker {
+  font-family: 'Caveat', cursive, sans-serif;
+}
+
+.font-heading {
+  font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--paper-white);
+}
+::-webkit-scrollbar-thumb {
+  background: #C9E2F5;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1B3A5C;
+}
+

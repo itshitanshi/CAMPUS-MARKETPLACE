@@ -1,0 +1,6 @@
+{
+  "name": "Campus Marketplace",
+  "description": "A single-page campus-exclusive buy and sell marketplace for college students to post and discover books, cycles, and electronics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
